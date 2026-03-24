@@ -1,0 +1,36 @@
+{
+  "slug": "e91-qkd",
+  "name": "E91 Entanglement-Based QKD",
+  "version": "1.0.0",
+  "author": "iniestarchen",
+  "license": "Apache-2.0",
+  "description": "Simulate the E91 QKD protocol (Ekert, 1991). Uses shared Bell pairs for key distribution. Alice and Bob measure in different bases \u2014 matching bases yield key bits, non-matching bases test the CHSH Bell inequality. Violation of CHSH (S > 2) proves the quantum channel is secure; S <= 2 indicates eavesdropping.",
+  "industries": [
+    "cryptography"
+  ],
+  "techniques": [
+    "gate"
+  ],
+  "difficulty": "intermediate",
+  "computation_model": "gate",
+  "algorithm_type": "circuit",
+  "qubit_count": 8,
+  "tags": [
+    "qkd",
+    "cryptography",
+    "e91",
+    "entanglement",
+    "chsh",
+    "intermediate"
+  ],
+  "access": "open",
+  "source": "official",
+  "metadata": {
+    "complexity_classical": "N/A",
+    "complexity_quantum": "O(2n) qubits for n Bell pairs",
+    "year_introduced": 1991,
+    "references": [
+      "https://doi.org/10.1103/PhysRevLett.67.661"
+    ]
+  }
+}
